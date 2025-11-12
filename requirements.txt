@@ -1,0 +1,6 @@
+streamlit
+tensorflow
+protobuf
+pillow
+matplotlib
+numpy
